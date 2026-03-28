@@ -20,38 +20,38 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     default:
-      "Entreprise de terrassement à Saint-Raphaël & Fréjus – TP Terrassement Pro",
+      "Entreprise de terrassement dans les alpes-maritime – TP Terrassement Pro",
     template: "%s | TP Terrassement Pro",
   },
   description:
-    "Entreprise de terrassement à Saint-Raphaël et Fréjus : VRD, assainissement, fondations, piscines, déblai-remblai et nivellement. Devis gratuit, intervention rapide.",
+    "Entreprise de terrassement dans les alpes-maritime : VRD, assainissement, fondations, piscines, déblai-remblai et nivellement. Devis gratuit, intervention rapide.",
   keywords: [
     "terrassement",
     "travaux publics",
     "VRD",
     "assainissement",
     "terrassier",
-    "terrassement Saint-Raphaël",
-    "terrassement Fréjus",
     "terrassement Nice",
+    "terrassement séranon",
+    "terrassement Grasse",
   ],
-  metadataBase: new URL("https://www.tp-terrassement-pro.fr"),
+  metadataBase: new URL("https://bertrand-solution-terrassement.vercel.app/"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title:
-      "Entreprise de terrassement à Saint-Raphaël & Fréjus – TP Terrassement Pro",
+      "Entreprise de terrassement dans les alpes-maritime – TP Terrassement Pro",
     description:
-      "Spécialiste du terrassement, VRD, fondations, piscines et travaux publics à Saint-Raphaël et Fréjus.",
-    url: "https://www.tp-terrassement-pro.fr",
+      "Spécialiste du terrassement, VRD, fondations, piscines et travaux publics dans les alpes-maritime.",
+    url: "https://bertrand-solution-terrassement.vercel.app/",
     siteName: "TP Terrassement Pro",
     images: [
       {
         url: "/images/og-terrassement.jpg",
         width: 1200,
         height: 630,
-        alt: "Entreprise de terrassement à Saint-Raphaël et Fréjus",
+        alt: "Entreprise de terrassement dans les alpes-maritime",
       },
     ],
     locale: "fr_FR",
@@ -91,18 +91,27 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <head>
+        {/*
+          Balise <head> :
+          - On place ici les balises meta, liens vers polices, scripts globaux, SEO, etc.
+        */}
+        {/*
+          Script JSON-LD (données structurées Schema.org pour le SEO local)
+          - Permet aux moteurs de recherche de mieux comprendre le site (type d'entreprise, coordonnées, horaires, etc.)
+          - À personnaliser avec tes vraies infos (adresse, téléphone, réseaux sociaux, etc.)
+        */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              "@id": "https://www.tp-terrassement-pro.fr/#business",
+              "@id": "https://bertrand-solution-terrassement.vercel.app/#business",
               name: "TP Terrassement Pro",
-              url: "https://www.tp-terrassement-pro.fr",
-              logo: "https://www.tp-terrassement-pro.fr/images/logo.png",
+              url: "https://bertrand-solution-terrassement.vercel.app/",
+              logo: "https://bertrand-solution-terrassement.vercel.app/images/logo.png",
               image: [
-                "https://www.tp-terrassement-pro.fr/images/og-terrassement.jpg",
+                "https://bertrand-solution-terrassement.vercel.app/images/og-terrassement.jpg",
               ],
               telephone: "+33XXXXXXXXX",
               priceRange: "€€",
@@ -143,11 +152,20 @@ export default function RootLayout({
             }),
           }}
         />
-        {/* Google Analytics */}
+        {/*
+          Google Analytics (balise de chargement du script GA4)
+          - Remplace G-XXXXXXXXXX par ton vrai identifiant Google Analytics
+          - Ce script charge la librairie Google Analytics de manière asynchrone
+        */}
         <script
           async
           src={`https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX`}
         ></script>
+        {/*
+          Google Analytics (initialisation du tracking)
+          - Ce script configure le suivi Google Analytics sur toutes les pages
+          - À personnaliser aussi avec ton identifiant GA4
+        */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -158,6 +176,9 @@ export default function RootLayout({
     `,
           }}
         />
+        {/*
+          Tu peux ajouter ici d'autres balises <meta>, <link> (favicon, polices, etc.) ou scripts nécessaires au SEO ou au tracking.
+        */}
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased ${bgGradient}  text-white`}
