@@ -5,13 +5,14 @@ import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import { servicesPaysagiste } from "../data/services";
 import { testimonials } from "../data/testimonials";
+import AnimatedSection from "../components/ui/animations/AnimatedSection";
 
 export default function PaysagistePage() {
   return (
     <main className="min-h-screen">
       {/* HERO */}
       <section className="relative flex flex-col lg:flex-row items-center justify-between gap-8 px-6 py-20 md:py-32 max-w-7xl mx-auto">
-        <section className="flex-1 flex flex-col items-start justify-center z-10">
+        <AnimatedSection delay={200} className="flex-1 flex flex-col items-start justify-center z-10">
           <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight drop-shadow-xl">
             Paysagiste moderne
             <br />
@@ -30,8 +31,9 @@ export default function PaysagistePage() {
           >
             Demander un devis
           </Button>
-        </section>
-        <figure className="relative  w-full h-[250px] sm:h-[350px] md:h-[400px] lg:h-[500px] lg:flex-1 flex justify-center items-center">
+        </AnimatedSection>
+        <AnimatedSection delay={400} className="relative w-full h-[250px] sm:h-[350px] md:h-[400px] lg:h-[500px] lg:flex-1 flex justify-center items-center">
+        <figure className="relative w-full h-[250px] sm:h-[350px] md:h-[400px] lg:h-[500px] lg:flex-1 flex justify-center items-center">
           <Image
             src="/images/banners/deblement-arbre.jpg"
             alt="Paysagiste moderne"
@@ -41,6 +43,7 @@ export default function PaysagistePage() {
             priority
           />
         </figure>
+        </AnimatedSection>
       </section>
 
       {/* SERVICES */}

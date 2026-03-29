@@ -27,15 +27,15 @@ export const bannerConfig: Record<string, BannerConfig> = {
     image: "/images/banners/engin-2.jpg",
   },
 
-  "/services": {
-    title: "Nos services",
-    subtitle: "Des prestations complètes pour particuliers et professionnels",
-    image: "/images/banners/engin-1.jpg",
-    cta: {
-      label: "Voir nos prestations",
-      href: "/services",
-    },
-  },
+  // "/services": {
+  //   title: "Nos services",
+  //   subtitle: "Des prestations complètes pour particuliers et professionnels",
+  //   image: "/images/banners/engin-1.jpg",
+  //   cta: {
+  //     label: "Voir nos prestations",
+  //     href: "/services",
+  //   },
+  // },
 
   "/contact": {
     title: "Besoin d’un renseignement ?",
