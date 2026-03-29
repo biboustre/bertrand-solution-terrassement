@@ -113,19 +113,19 @@ export default function RootLayout({
               image: [
                 "https://bertrand-solution-terrassement.vercel.app/images/og-terrassement.jpg",
               ],
-              telephone: "+33XXXXXXXXX",
+              telephone: "+33663058565",
               priceRange: "€€",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "Adresse réelle",
-                addressLocality: "Saint-Raphaël",
-                postalCode: "83700",
+                addressLocality: "Séranon",
+                postalCode: "06420",
                 addressCountry: "FR",
               },
               geo: {
                 "@type": "GeoCoordinates",
-                latitude: 43.424,
-                longitude: 6.769,
+                latitude: 43.908,
+                longitude: 6.987,
               },
               openingHoursSpecification: [
                 {
@@ -138,7 +138,7 @@ export default function RootLayout({
                     "Friday",
                   ],
                   opens: "08:00",
-                  closes: "18:00",
+                  closes: "19:00",
                 },
               ],
               areaServed: {
@@ -195,3 +195,70 @@ export default function RootLayout({
     </html>
   );
 }
+
+
+
+
+
+
+
+
+// Voici les étapes détaillées pour configurer le tracking GOOGLE ANALYTICS (GA4) sur ton site Next.js pour ton client :
+
+// Créer un compte Google Analytics (si ce n’est pas déjà fait)
+
+// Va sur https://analytics.google.com/
+// Connecte-toi avec le compte Google du client (ou crée-en un)
+// Clique sur “Démarrer la mesure” puis suis les étapes pour créer un compte et une propriété GA4.
+// Récupérer l’identifiant de mesure GA4
+
+// Une fois la propriété créée, va dans “Admin” > “Flux de données” > choisis le flux web (site).
+// Tu verras un identifiant du type G-XXXXXXXXXX (exemple : G-1A2B3C4D5E). Copie-le.
+// Remplacer l’identifiant dans le code
+
+// Dans layout.tsx, remplace toutes les occurrences de G-XXXXXXXXXX par l’identifiant réel du client (ex : G-1A2B3C4D5E) :
+// Dans la balise <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX">
+// Dans le script d’initialisation gtag('config', 'G-XXXXXXXXXX');
+// Déployer le site
+
+// Pousse tes modifications sur la branche de production (ou demande au client de le faire).
+// Vercel va automatiquement déployer la nouvelle version.
+// Vérifier que le tracking fonctionne
+
+// Va sur le site en production.
+// Retourne dans Google Analytics > “Temps réel” : tu dois voir au moins 1 utilisateur actif (toi).
+// Tu peux aussi installer l’extension Chrome “Google Tag Assistant” pour vérifier que la balise GA4 est bien détectée.
+
+// ===================================================================================
+
+// Voici toutes les étapes pour bien utiliser le script JSON-LD Schema.org (SEO local) dans ton site, avec explications :
+
+// Comprendre à quoi ça sert
+
+// Le script JSON-LD (type="application/ld+json") permet d’ajouter des “données structurées” à ta page.
+// Ces données aident Google et les moteurs de recherche à comprendre précisément le contenu de la page (ici : entreprise locale, coordonnées, horaires, etc.).
+// Cela améliore le SEO local et peut afficher des infos enrichies dans Google (ex : encadré entreprise, horaires, avis…).
+// Où trouver la documentation officielle
+
+// La référence officielle est https://schema.org/LocalBusiness
+// Tu peux explorer d’autres types sur https://schema.org/docs/full.html
+// Générer facilement le code JSON-LD
+
+// Tu peux utiliser des générateurs en ligne pour ne rien oublier, par exemple :
+// https://technicalseo.com/tools/schema-markup-generator/
+// https://www.jamesdflynn.com/json-ld-generator/
+// Choisis “Local Business” ou “Entreprise locale”, remplis les champs (nom, adresse, téléphone, horaires, réseaux sociaux…).
+// Le générateur te donne le code JSON à copier.
+// Personnaliser le code dans ton projet
+
+// Remplace les valeurs fictives dans le script de layout.tsx par les vraies infos du client :
+// name, url, logo, image, telephone, address, geo, openingHoursSpecification, areaServed, sameAs (liens réseaux sociaux).
+// Tester et valider le balisage
+
+// Va sur https://search.google.com/test/rich-results
+// Colle l’URL de ta page en production ou le code JSON-LD pour vérifier qu’il n’y a pas d’erreur.
+// À retenir
+
+// Tu n’as pas besoin de t’inscrire sur schema.org, c’est juste une norme.
+// Le script doit être dans la balise <head> (comme tu l’as fait).
+// Mets à jour les infos dès qu’elles changent (adresse, horaires…).
