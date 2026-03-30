@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     default:
-      "Entreprise de terrassement dans les alpes-maritime – TP Terrassement Pro",
+      "Entreprise de terrassement dans les alpes-maritime – Bertrand Solution Terrassement",
     template: "%s | TP Terrassement Pro",
   },
   description:
@@ -37,18 +37,18 @@ export const metadata: Metadata = {
   ],
   metadataBase: new URL("https://bertrand-solution-terrassement.vercel.app/"),
   alternates: {
-    canonical: "/",
+    canonical: "https://bertrand-solution-terrassement.vercel.app/",
   },
   openGraph: {
     title:
-      "Entreprise de terrassement dans les alpes-maritime – TP Terrassement Pro",
+      "Entreprise de terrassement dans les alpes-maritime – Bertrand Solution Terrassement",
     description:
       "Spécialiste du terrassement, VRD, fondations, piscines et travaux publics dans les alpes-maritime.",
     url: "https://bertrand-solution-terrassement.vercel.app/",
-    siteName: "TP Terrassement Pro",
+    siteName: "Bertrand Solution Terrassement",
     images: [
       {
-        url: "/images/og-terrassement.jpg",
+        url: "/images/logo.png",
         width: 1200,
         height: 630,
         alt: "Entreprise de terrassement dans les alpes-maritime",
@@ -59,11 +59,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Entreprise de Terrassement & Travaux Publics - TP Terrassement Pro",
+    title: "Entreprise de Terrassement & Travaux Publics - Bertrand Solution Terrassement",
     description:
-      "TP Terrassement Pro Alpes maritime, spécialiste du terrassement, VRD, assainissement, nivellement et travaux publics pour professionnels et particuliers.",
-    site: "@tpterrassementpro",
-    images: ["/images/og-terrassement.jpg"],
+      " Bertrand Solution Terrassement, Alpes maritime, spécialiste du terrassement, VRD, assainissement, nivellement et travaux publics pour professionnels et particuliers.",
+    site: "@bertrandterrassement",
+    images: ["/images/logo.png"],
   },
   robots: {
     index: true,
@@ -107,11 +107,11 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "@id": "https://bertrand-solution-terrassement.vercel.app/#business",
-              name: "TP Terrassement Pro",
+              name: "Bertrand Solution Terrassement",
               url: "https://bertrand-solution-terrassement.vercel.app/",
               logo: "https://bertrand-solution-terrassement.vercel.app/images/logo.png",
               image: [
-                "https://bertrand-solution-terrassement.vercel.app/images/og-terrassement.jpg",
+                "https://bertrand-solution-terrassement.vercel.app/images/logo.png",
               ],
               telephone: "+33663058565",
               priceRange: "€€",
