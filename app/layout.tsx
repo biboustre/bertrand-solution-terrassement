@@ -262,3 +262,32 @@ export default function RootLayout({
 // Tu n’as pas besoin de t’inscrire sur schema.org, c’est juste une norme.
 // Le script doit être dans la balise <head> (comme tu l’as fait).
 // Mets à jour les infos dès qu’elles changent (adresse, horaires…).
+
+
+
+
+
+
+
+
+// Voici l’analyse de ton fichier layout.tsx (Next.js 2026, SEO, bonnes pratiques) :
+
+// Points positifs :
+
+// Utilisation correcte de la nouvelle API app/ et du composant RootLayout.
+// Déclaration complète de l’objet metadata (SEO, OpenGraph, Twitter, robots, icons).
+// Intégration des polices via next/font/google (performant).
+// Script JSON-LD pour le SEO local (très bon pour Google).
+// Préparation pour Google Analytics (GA4).
+// Structure HTML propre, balises sémantiques, accessibilité (lang, id="main-content").
+// Fournisseurs de contexte (DarkModeProvider) bien placés.
+// Suggestions/corrections :
+
+// Remplace G-XXXXXXXXXX par le vrai ID Google Analytics (sinon pas de tracking).
+// L’attribut alternates.canonical doit être une URL absolue (pas "/"), donc :
+// alternates: { canonical: "https://bertrand-solution-terrassement.vercel.app/" }
+// keywords n’est plus utilisé par Google, mais tu peux le garder pour d’autres moteurs.
+// Ajoute éventuellement une balise <meta name="viewport" content="width=device-width, initial-scale=1" /> dans <head> pour le responsive.
+// Vérifie que les chemins d’images (OpenGraph, favicon, etc.) sont corrects en production.
+// Pour la performance, tu peux précharger les polices si besoin (optionnel avec next/font).
+// Si tu veux aller plus loin : ajoute des balises meta supplémentaires (author, theme-color, etc.) selon le besoin.
