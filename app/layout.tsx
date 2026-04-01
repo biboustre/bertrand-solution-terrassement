@@ -6,6 +6,7 @@ import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import Banner from "./components/layout/Banner";
 import { DarkModeProvider } from "./components/layout/DarkModeProvider";
+import Script from "next/dist/client/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,6 +32,8 @@ export const metadata: Metadata = {
     "VRD",
     "assainissement",
     "terrassier",
+    "paysagiste",
+    "éspace vert",
     "terrassement Nice",
     "terrassement séranon",
     "terrassement Grasse",
@@ -59,7 +62,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Entreprise de Terrassement & Travaux Publics - Bertrand Solution Terrassement",
+    title:
+      "Entreprise de Terrassement & Travaux Publics - Bertrand Solution Terrassement",
     description:
       " Bertrand Solution Terrassement, Alpes maritime, spécialiste du terrassement, VRD, assainissement, nivellement et travaux publics pour professionnels et particuliers.",
     site: "@bertrandterrassement",
@@ -95,18 +99,24 @@ export default function RootLayout({
           Balise <head> :
           - On place ici les balises meta, liens vers polices, scripts globaux, SEO, etc.
         */}
+        {/* Google Tag Manager */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TFKWQVJL');`}
+        </Script>
         {/*
           Script JSON-LD (données structurées Schema.org pour le SEO local)
           - Permet aux moteurs de recherche de mieux comprendre le site (type d'entreprise, coordonnées, horaires, etc.)
           - À personnaliser avec tes vraies infos (adresse, téléphone, réseaux sociaux, etc.)
         */}
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              "@id": "https://bertrand-solution-terrassement.vercel.app/#business",
+              "@id":
+                "https://bertrand-solution-terrassement.vercel.app/#business",
               name: "Bertrand Solution Terrassement",
               url: "https://bertrand-solution-terrassement.vercel.app/",
               logo: "https://bertrand-solution-terrassement.vercel.app/images/logo.png",
@@ -117,9 +127,9 @@ export default function RootLayout({
               priceRange: "€€",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Adresse réelle",
+                streetAddress: "471 Chem. de la Clue, 06750 Séranon",
                 addressLocality: "Séranon",
-                postalCode: "06420",
+                postalCode: "06750",
                 addressCountry: "FR",
               },
               geo: {
@@ -152,6 +162,7 @@ export default function RootLayout({
             }),
           }}
         />
+
         {/*
           Google Analytics (balise de chargement du script GA4)
           - Remplace G-XXXXXXXXXX par ton vrai identifiant Google Analytics
@@ -159,23 +170,25 @@ export default function RootLayout({
         */}
         <script
           async
-          src={`https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX`}
+          src={`https://www.googletagmanager.com/gtag/js?id=G-3X72RE3H2Z`}
         ></script>
+
         {/*
           Google Analytics (initialisation du tracking)
           - Ce script configure le suivi Google Analytics sur toutes les pages
           - À personnaliser aussi avec ton identifiant GA4
         */}
-        <script
+        {/* <script
           dangerouslySetInnerHTML={{
             __html: `
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
+      gtag('config', 'G-3X72RE3H2Z');
     `,
           }}
-        />
+        /> */}
+
         {/*
           Tu peux ajouter ici d'autres balises <meta>, <link> (favicon, polices, etc.) ou scripts nécessaires au SEO ou au tracking.
         */}
@@ -183,6 +196,15 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased ${bgGradient}  text-white`}
       >
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-TFKWQVJL"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
         <DarkModeProvider>
           <Header />
           <Banner />
@@ -195,13 +217,6 @@ export default function RootLayout({
     </html>
   );
 }
-
-
-
-
-
-
-
 
 // Voici les étapes détaillées pour configurer le tracking GOOGLE ANALYTICS (GA4) sur ton site Next.js pour ton client :
 
@@ -262,13 +277,6 @@ export default function RootLayout({
 // Tu n’as pas besoin de t’inscrire sur schema.org, c’est juste une norme.
 // Le script doit être dans la balise <head> (comme tu l’as fait).
 // Mets à jour les infos dès qu’elles changent (adresse, horaires…).
-
-
-
-
-
-
-
 
 // Voici l’analyse de ton fichier layout.tsx (Next.js 2026, SEO, bonnes pratiques) :
 
