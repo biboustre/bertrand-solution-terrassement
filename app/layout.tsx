@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./styles/globals.css";
@@ -212,6 +213,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <Analytics />
         </DarkModeProvider>
       </body>
     </html>
