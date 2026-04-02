@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://template-vitrine-nextjs.vercel.app/
+Host: https://bertrandsolutionterrassement.fr
 
 # Sitemaps
-Sitemap: https://template-vitrine-nextjs.vercel.app/sitemap.xml
+Sitemap: https://bertrandsolutionterrassement.fr
