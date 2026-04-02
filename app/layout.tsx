@@ -218,6 +218,8 @@ export default function RootLayout({
   );
 }
 
+// 213.186.33.5
+
 // Voici les étapes détaillées pour configurer le tracking GOOGLE ANALYTICS (GA4) sur ton site Next.js pour ton client :
 
 // Créer un compte Google Analytics (si ce n’est pas déjà fait)
