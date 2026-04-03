@@ -24,7 +24,7 @@ export const bannerConfig: Record<string, BannerConfig> = {
     title: "À propos de nous",
     subtitle:
       "Une entreprise familiale avec des valeurs fortes et un savoir-faire reconnu",
-    image: "/images/banners/engin-2.jpg",
+    image: "/images/banners/mini-pelle-7.jpg",
   },
 
   // "/services": {
@@ -40,6 +40,6 @@ export const bannerConfig: Record<string, BannerConfig> = {
   "/contact": {
     title: "Besoin d’un renseignement ?",
     subtitle: "Contactez-nous, nous vous répondrons rapidement",
-    image: "/images/banners/engin-3.jpg",
+    image: "/images/banners/mini-pelle-7.jpg",
   },
 };
