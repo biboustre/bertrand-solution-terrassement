@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     siteName: "Bertrand Solution Terrassement",
     images: [
       {
-        url: "/images/logo.png",
+        url: "/images/colored-logo.svg",
         width: 1200,
         height: 630,
         alt: "Entreprise de terrassement dans les alpes-maritime",
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     description:
       " Bertrand Solution Terrassement, Alpes maritime, spécialiste du terrassement, VRD, assainissement, nivellement et travaux publics pour professionnels et particuliers.",
     site: "@bertrandterrassement",
-    images: ["/images/logo.png"],
+    images: ["/images/colored-logo.svg"],
   },
   robots: {
     index: true,
@@ -121,9 +121,9 @@ export default function RootLayout({
                 "https://bertrandsolutionterrassement.fr/#business",
               name: "Bertrand Solution Terrassement",
               url: "https://bertrandsolutionterrassement.fr/",
-              logo: "https://bertrandsolutionterrassement.fr/images/logo.png",
+              logo: "https://bertrandsolutionterrassement.fr/images/colored-logo.svg",
               image: [
-                "https://bertrandsolutionterrassement.fr/images/logo.png",
+                "https://bertrandsolutionterrassement.fr/images/colored-logo.svg",
               ],
               telephone: "+33663058565",
               priceRange: "€€",
