@@ -56,7 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://bertrandsolutionterrassement.fr";
 
   const criticalPages = ["", "/about", "/contact", "/zones-d-intervention"];
-  const pillarPages = ["/terrassement", "/assainissement", "/piscine"];
+  const pillarPages = ["/services/terrassement", "/services/assainissement", "/services/piscine", "/paysagiste"];
   const localPages = [
     "/terrassement/grasse",
     "/terrassement/seranon",
