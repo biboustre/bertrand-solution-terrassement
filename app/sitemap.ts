@@ -53,7 +53,7 @@ import type { MetadataRoute } from "next";
 
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://monsite.fr";
+  const baseUrl = "https://bertrandsolutionterrassement.fr";
 
   const criticalPages = ["", "/about", "/contact", "/zones-d-intervention"];
   const pillarPages = ["/services/terrassement", "/services/assainissement", "/services/piscine", "/paysagiste"];
