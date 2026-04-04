@@ -9,6 +9,7 @@ import Footer from "./components/layout/Footer";
 import Banner from "./components/layout/Banner";
 import { DarkModeProvider } from "./components/layout/DarkModeProvider";
 import Script from "next/dist/client/script";
+import ScrollToTop from "./components/features/ScrollToTop";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -208,6 +209,7 @@ export default function RootLayout({
           ></iframe>
         </noscript>
         <DarkModeProvider>
+          <ScrollToTop />
           <Header />
           <Banner />
           <main id="main-content" className="">
