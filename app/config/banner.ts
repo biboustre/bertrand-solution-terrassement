@@ -42,4 +42,33 @@ export const bannerConfig: Record<string, BannerConfig> = {
     subtitle: "Contactez-nous, nous vous répondrons rapidement",
     image: "/images/banners/mini-pelle-7.jpg",
   },
+
+  "/services/terrassement": {
+    title: "Terrassement",
+    subtitle:
+      "Des travaux de terrassement précis et efficaces pour préparer votre terrain",
+    image: "/images/banners/mini-pelle-7.jpg",
+  },
+
+  "/services/assainissement": {
+    title: "Assainissement",
+    subtitle:
+      "Des solutions d’assainissement adaptées à vos besoins et à votre budget",
+    image: "/images/banners/mini-pelle-7.jpg",
+  },
+
+  "/services/piscine": {
+    title: "Piscine",
+    subtitle:
+      "Des piscines sur mesure pour votre jardin et votre confort",
+    image: "/images/banners/mini-pelle-7.jpg",
+  },
+
+  "/paysagiste": {
+    title: "Paysagiste",
+    subtitle:
+      "Des aménagements paysagers pour votre jardin et votre confort",
+    image: "/images/banners/mini-pelle-7.jpg",
+  },
+
 };
